@@ -34,12 +34,12 @@ async def main():
         Schüler= await input("")
         S1=S2,Schüler
         S2=S1
-        print("   /"b"\033[1A")
+        print("   /",b,"\033[1A")
         a= await (input(""))
         S1=S2,a,"/",b
         S2=S1
-        a=a.replace("'","")
-        b=b.replace("'","")
+        a=a.replace("'",'')
+        b=b.replace("'",'')
         a=int(a)
         b=int(b)
 
