@@ -34,12 +34,12 @@ async def main():
         Schüler= await input("")
         S1=S2,Schüler
         S2=S1
-        print("   /",b,"\033[1A")
+        print("   /"b"\033[1A")
         a= await (input(""))
         S1=S2,a,"/",b
         S2=S1
-        a=a.replace("'","").replace(",","").replace(")","").replace("(","")
-        b=b.replace("'","").replace(",","").replace(")","").replace("(","")
+        a=a.replace("'",'')
+        b=b.replace("'",'')
         a=int(a)
         b=int(b)
 
@@ -69,6 +69,7 @@ async def main():
 
         wert=int(wert)
         End=Note1,ad
+        End=End.replace("'","").replace(",","").replace(")","").replace("(","")
         print(End)
         S1=(S2,"Note:",End,"_")
         S2=str(S1)
@@ -89,11 +90,11 @@ async def main():
             repet=repet+1
         else:
             repet2=1
+            while repet2<30
             print("")
-            if repet2>30:
-                print(S1)
+            repet2=+1
             else:
-                repet2+1
+                print(S1)
 await main()
 
   </script>
