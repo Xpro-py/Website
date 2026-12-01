@@ -20,7 +20,7 @@ anzahl=0
 durchschnit=0
 S2=str("Noten:")
 print("maximale Punktzahl")
-b=(input(""))
+b= await (input(""))
 a=0
 
 S1=str(S2)
@@ -31,11 +31,11 @@ while repet>0:
     print(".","\033[1A\033[2C")
     print(".","\033[1A\033[3C")
     print("Name des Schülers:")
-    Schüler=input("")
+    Schüler= await input("")
     S1=S2,Schüler
     S2=S1
     print("   /",b,"\033[1A")
-    a=(input(""))
+    a= await (input(""))
     S1=S2,a,"/",b
     S2=S1
     a=int(a)
@@ -81,7 +81,7 @@ while repet>0:
     print("")
     print("drücke Enter um fordzufahren","\033[1A")
 
-    weiter="-",input(""),"-"
+    weiter="-",await input(""),"-"
     if weiter==('-', '', '-'):
         time.sleep(3)
         repet=repet+1
@@ -97,3 +97,4 @@ while repet>0:
 </html>
 
 
+	◦	
