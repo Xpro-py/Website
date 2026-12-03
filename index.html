@@ -20,7 +20,7 @@ async def main():
     durchschnit=0
     a=0
     S2=str("Noten:")
-    print("V2.1")
+    print("V2.11")
     print("maximale Punktzahl")
     b= await (input(""))
     a=0
@@ -34,6 +34,7 @@ async def main():
         print(".","\033[1A\033[3C")
         print("Name des Schülers:")
         Schüler= await input("")
+        print(a)
         S1=S2,Schüler
         S2=S1
         print("   /",b,"\033[1A")
@@ -42,7 +43,6 @@ async def main():
         S2=S1
         a=a.replace(" ","")
         b=b.replace(" ","")
-        print(a)
         a=int(a)
         b=int(b)
 
