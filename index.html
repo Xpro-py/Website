@@ -41,8 +41,8 @@ async def main():
         a= await (input(""))
         S1=S2,a,"/",b
         S2=S1
-        a=a.replace(" ","")
-        b=b.replace(" ","")
+        a=a.replace(" ","").replace(",",".")
+        b=b.replace(" ","").replace(",",".")
         a=int(a)
         b=int(b)
 
@@ -62,7 +62,7 @@ async def main():
             ad=""
             wert=0
         else:
-            if rundung<=7:
+            if rundung<5:
                 ad="-"
                 wert=-0.5
             else:
@@ -85,7 +85,7 @@ async def main():
         print("Durchschnit:",durchschnit/anzahl)
         print("")
         print("")
-        print("drücke Enter um fordzufahren",)
+        print("drücke Enter um fordzufahren")
 
         weiter="-",await input(""),"-"
         if weiter==('-', '', '-'):
