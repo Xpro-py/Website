@@ -9,6 +9,7 @@
   <script type="module" src="https://pyscript.net/releases/2024.11.1/core.js"></script>
 </head>
 <body>
+       
   <h2>Punkte zu Noten:</h2>
   <script type="py" terminal worker>
     
@@ -20,7 +21,7 @@ async def main():
     durchschnit=0
     a=1
     S2=str("Noten:")
-    print("V2.21")
+    print("V2.4")
     print("maximale Punktzahl")
     b= await (input(""))
     
@@ -31,7 +32,6 @@ async def main():
     while repet>0:
         print("Name des Schülers:")
         Schüler= await input("")
-        print(a)
         S1=S2,Schüler
         S2=S1
         print("   /",b)
@@ -39,8 +39,6 @@ async def main():
         a= await (input(""))
         S1=S2,a,"/",b
         S2=S1
-        a=a.replace(" ","").replace(",",".")
-        b=b.replace(" ","").replace(",",".")
         a=int(a)
         b=int(b)
 
@@ -80,7 +78,8 @@ async def main():
         anzahl=+1
         S1= S2.replace("'","").replace(",","").replace(")","").replace("(","")
         S2=S1
-        print(S1.replace("_","\033[-1A"))
+        S2=S1.replace("_"," ; ")
+        S1=S2
         print("Durchschnit:",durchschnit/anzahl)
         print("")
         print("")
