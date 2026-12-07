@@ -26,11 +26,12 @@ async def main():
     print("V4.0")
     print("maximale Punktzahl")
     b= await (input(""))
-    if int(b):
+    überprüfen=(b.isdigit())
+    if überprüfen== True:
         print("")
     else:
-        print("maximale Punktzahl must be a Number:")
-        b= await (input(""))
+        print("must be a number:")
+        b=input("-")
     
 
     S1=str(S2)
