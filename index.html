@@ -45,8 +45,8 @@ async def main():
         a= await (input(f"{ESC}[A{ESC}[10C"))
         S1=S2,a,"/",b
         S2=S1
-        a=int(a)
-        b=int(b)
+        a= await (int(a))
+        b= await (int(b))
 
         Note=6-(a*(100/b))/(100/6)/1.2
         Note=str(Note)
