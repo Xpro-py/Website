@@ -36,8 +36,7 @@ async def main():
         S1=S2,Schüler
         S2=S1
         print("   /",b)
-        print("\x1b[A\r", end="", flush=True)
-        a= await (input(""))
+        a= await (input(f"{ESC}[A{ESC}[10C"))
         S1=S2,a,"/",b
         S2=S1
         a=int(a)
