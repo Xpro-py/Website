@@ -43,6 +43,12 @@ async def main():
         S2=S1
         print("   /",b)
         a= await (input(f"{ESC}[A{ESC}[10C"))
+        überprüfen=(b.isdigit())
+        if überprüfen== True:
+            print("")
+        else:
+            print("must be a number:")
+            b=input("-")
         S1=S2,a,"/",b
         S2=S1
         a= await (int(a))
