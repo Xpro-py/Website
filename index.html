@@ -23,7 +23,7 @@ async def main():
     durchschnit=0
     a=1
     S2=str("Noten:")
-    print("V3.7")
+    print("V4.0")
     print("maximale Punktzahl")
     b= await (input(""))
     
@@ -73,7 +73,7 @@ async def main():
         S1=(S2,"Note:",End,"_")
         S2=str(S1)
         wert=+Note1
-        durchschnit=+wert
+        durchschnit=durchschnit+wert
         anzahl=+1
         S1= S2.replace("'","").replace(",","").replace(")","").replace("(","")
         S2=S1
@@ -89,12 +89,7 @@ async def main():
             time.sleep(3)
             repet=repet+1
         else:
-            repet2=1
-            while repet2<30:
-                print("")
-                repet2=+1
-            else:
-                print(S1)
+            print(S1)
 await main()
 
   </script>
