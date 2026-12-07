@@ -44,12 +44,14 @@ async def main():
         S2=S1
         print("   /",b)
         a= await (input(f"{ESC}[A{ESC}[10C"))
-        überprüfen=(b.isdigit())
+        überprüfen=(a.isdigit())
         if überprüfen== True:
             print("")
+            if int(a)>int(b):
+                print("Bist du Dumm?!")
         else:
             print("must be a number:")
-            b=input("-")
+            a= await (input("-"))
         S1=S2,a,"/",b
         S2=S1
         a= await (int(a))
